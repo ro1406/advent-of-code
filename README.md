@@ -4,6 +4,11 @@ This repository contains my solutions to the [Advent of Code](https://adventofco
 
 ## 📊 Progress
 
+### 2026
+**⭐ 2/24 stars** - In progress!
+
+Just getting started on the 2026 Advent of Code challenge.
+
 ### 2025
 **⭐ 24/24 stars** - All challenges completed!
 
@@ -23,7 +28,11 @@ advent-of-code/
 │   ├── Day1/
 │   ├── Day2/
 │   └── ...
-└── 2025/
+├── 2025/
+│   ├── Day1/
+│   ├── Day2/
+│   └── ...
+└── 2026/
     ├── Day1/
     ├── Day2/
     └── ...
@@ -36,6 +45,7 @@ Each day contains Python solutions for both parts of the challenge, typically na
 The problem statements and input files for each day can be found on the official Advent of Code website:
 - **[2024 Challenges](https://adventofcode.com/2024)** - All 25 days of puzzles and inputs
 - **[2025 Challenges](https://adventofcode.com/2025)** - All 12 days of puzzles and inputs
+- **[2026 Challenges](https://adventofcode.com/2026)** - Puzzles and inputs for this year
 
 Each day's page contains the problem description, your personalized input file, and the ability to submit answers once you've solved the puzzle.
 
